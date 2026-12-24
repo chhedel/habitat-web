@@ -288,7 +288,7 @@
   <main>
     <div class="content-container">
       <h1>Privacy Policy</h1>
-      <p class="last-updated">Last Updated: December 14, 2026 · Effective: December 14, 2026</p>
+      <p class="last-updated">Last Updated: December 24, 2026 · Effective: December 24, 2026</p>
       
       <!-- 1. Who We Are -->
       <section>
@@ -330,13 +330,14 @@
         <h3>3.2 Photos (Camera &amp; Photo Library)</h3>
         <p>When you use the <strong>habit verification</strong> feature, you can take a photo or select one from your library. These photos are:</p>
         <ul>
-          <li>Sent to <strong>Google Gemini API</strong> (Google LLC) for AI-based analysis</li>
+          <li>Sent to <strong>Anthropic</strong> (Anthropic, PBC, USA) for AI-based analysis with the Claude model. From app version 1.0.13, they are passed on through our server function, hosted by Supabase</li>
           <li>Used solely to verify whether your photo matches your declared habit</li>
           <li><strong>Not stored on our servers</strong> — we do not retain, save, or archive your photos</li>
-          <li>Processed by Google according to their <a href="https://ai.google.dev/gemini-api/terms" class="contact-link">Gemini API Terms of Service</a> and <a href="https://policies.google.com/privacy" class="contact-link">Privacy Policy</a></li>
+          <li>Processed by Anthropic according to their <a href="https://www.anthropic.com/legal/commercial-terms" class="contact-link">Commercial Terms</a> and <a href="https://www.anthropic.com/legal/privacy" class="contact-link">Privacy Policy</a></li>
         </ul>
+        <p>To prevent abuse, our server counts verifications per day. For this it processes a random ID of your app installation and a hashed form of your IP address. These counters are deleted after about two days. Photos you confirm yourself, without AI, do not leave your device.</p>
         <div class="highlight-box">
-          <p><strong>Important:</strong> Photos may contain personal information (e.g., your face, surroundings). By using the verification feature, you consent to sending this image data to Google for analysis.</p>
+          <p><strong>Important:</strong> Photos may contain personal information (e.g., your face, surroundings). By using the verification feature, you consent to sending this image data to Anthropic for analysis.</p>
         </div>
 
         <h3>3.3 Subscription &amp; Purchase Data</h3>
@@ -366,7 +367,7 @@
       <!-- 4. AI-Powered Features -->
       <section>
         <h2>4. AI-Powered Features</h2>
-        <p>HabitAt uses <strong>Google Gemini</strong> (a generative AI model) for the following features:</p>
+        <p>HabitAt uses <strong>Anthropic Claude</strong> (a generative AI model) for the following features:</p>
         <ul>
           <li><strong>Photo verification:</strong> Analyzing whether a submitted photo matches the declared habit</li>
           <li><strong>Visual parameter generation:</strong> Generating verification criteria during onboarding</li>
@@ -435,10 +436,16 @@
           </thead>
           <tbody>
             <tr>
-              <td>Gemini API</td>
-              <td>Google LLC</td>
+              <td>Claude API</td>
+              <td>Anthropic, PBC</td>
               <td>Photo analysis &amp; AI coaching</td>
-              <td><a href="https://policies.google.com/privacy">Link</a></td>
+              <td><a href="https://www.anthropic.com/legal/privacy">Link</a></td>
+            </tr>
+            <tr>
+              <td>Supabase</td>
+              <td>Supabase, Inc.</td>
+              <td>Server function for photo analysis, daily limits</td>
+              <td><a href="https://supabase.com/privacy">Link</a></td>
             </tr>
             <tr>
               <td>RevenueCat</td>
@@ -474,7 +481,7 @@
         <h2>8. Data Retention</h2>
         <ul>
           <li><strong>Local data:</strong> Stored until you delete the App or reset your data within the App</li>
-          <li><strong>Photos:</strong> Not retained — processed in real-time by Google Gemini and discarded</li>
+          <li><strong>Photos:</strong> Not retained by us. Anthropic may keep them for a limited time as described in its privacy policy</li>
           <li><strong>Subscription data:</strong> Retained by RevenueCat and Apple as long as your subscription is active</li>
           <li><strong>Content strikes:</strong> Stored locally on your device</li>
         </ul>
@@ -497,7 +504,7 @@
           <li><strong>Deleting your data</strong> via Settings → Factory Reset within the App</li>
           <li><strong>Deleting the App</strong> from your device</li>
         </ul>
-        <p>For any data held by third-party services (RevenueCat, Google), please contact them directly or email us at <a href="mailto:mail@habitat-app.de" class="contact-link">mail@habitat-app.de</a> and we will assist you.</p>
+        <p>For any data held by third-party services (RevenueCat, Anthropic, Supabase), please contact them directly or email us at <a href="mailto:mail@habitat-app.de" class="contact-link">mail@habitat-app.de</a> and we will assist you.</p>
         <p>You also have the right to lodge a complaint with your local data protection authority.</p>
       </section>
 
@@ -505,7 +512,7 @@
       <section>
         <h2>10. Data Security</h2>
         <ul>
-          <li>All communication with Google Gemini API and RevenueCat is encrypted via <strong>HTTPS/TLS</strong></li>
+          <li>All communication with our server, Anthropic and RevenueCat is encrypted via <strong>HTTPS/TLS</strong></li>
           <li>Photos are transmitted securely and not stored on any server we operate</li>
           <li>Local data on your device is protected by your device's security features (passcode, Face ID, etc.)</li>
         </ul>
